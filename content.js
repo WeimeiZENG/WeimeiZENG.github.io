@@ -472,9 +472,9 @@ window.SITE = {
           src: "assets/img/stories/ai-hitl-swimlane.svg",
           type: "image",
           alt: {
-            en: "Illustrative swimlane diagram: the AI workflow drafts, people confirm, assign and send",
-            de: "Illustratives Swimlane-Diagramm: Die KI bereitet vor, Menschen bestätigen, weisen zu und versenden",
-            zh: "示意泳道图：AI 工作流准备草稿，由人确认、分配和发送"
+            en: "Illustrative swimlane diagram: the customer requests a quote, the AI workflow interprets it and drafts the quote, a sales rep confirms the data, reviews, approves and sends it",
+            de: "Illustratives Swimlane-Diagramm: Der Kunde fragt ein Angebot an, der KI-Workflow interpretiert die Anfrage und erstellt den Entwurf, ein Vertriebsmitarbeiter bestätigt die Daten, prüft, gibt frei und versendet",
+            zh: "示意泳道图：客户发来报价请求，AI 工作流理解请求并起草报价，销售确认数据、审核、批准并发送"
           },
           caption: {
             en: "Where people stay in the loop — illustrative, not a real system",
@@ -565,9 +565,9 @@ window.SITE = {
           zh: "用 Python 做了一个 RAG 问答助手，回答关于产品团队工作方法的问题：8 份知识文档，向量化后存进向量数据库，检索后再重新排序。自己在用。"
         },
         {
-          en: "Built Xiaorizi, a 24-day habit app for Android: requirements first, then built with AI coding tools, with tests and automatic builds.",
-          de: "Xiaorizi gebaut, eine 24-Tage-Gewohnheits-App für Android: zuerst die Anforderungen, dann mit KI-Coding-Tools umgesetzt, mit Tests und automatischen Builds.",
-          zh: "做了“小日子”，一个 24 天的安卓习惯打卡 App：先写需求文档，再用 AI 编程工具做出来，带测试和自动打包。"
+          en: "Built Little Days (Xiaorizi), a 24-day habit app for Android: requirements first, then built with AI coding tools, with tests and automatic builds.",
+          de: "Little Days (Xiaorizi) gebaut, eine 24-Tage-Gewohnheits-App für Android: zuerst die Anforderungen, dann mit KI-Coding-Tools umgesetzt, mit Tests und automatischen Builds.",
+          zh: "做了“小日子”（英文名 Little Days），一个 24 天的安卓习惯打卡 App：先写需求文档，再用 AI 编程工具做出来，带测试和自动打包。"
         },
         {
           en: "At work, product delivery is shifting: developers prototype fast with coding agents; I validate the prototype with stakeholders, then turn it into requirements and check them against the process before build and test.",
@@ -585,20 +585,20 @@ window.SITE = {
           src: "assets/img/stories/xiaorizi-app.jpg",
           type: "image",
           alt: {
-            en: "Home screen of the Xiaorizi habit app with sleep, meal and exercise tiles",
-            de: "Startbildschirm der Gewohnheits-App Xiaorizi mit Kacheln für Schlaf, Essen und Bewegung",
-            zh: "“小日子”App 首页，有睡眠、饮食和运动的打卡方块"
+            en: "Home screen of the Little Days habit app (English version) with sleep, meal and exercise tiles",
+            de: "Startbildschirm der Gewohnheits-App Little Days (englische Version) mit Kacheln für Schlaf, Essen und Bewegung",
+            zh: "“小日子”App 首页（英文版），有睡眠、饮食和运动的打卡方块"
           },
           caption: {
-            en: "Xiaorizi: one tap per habit",
-            de: "Xiaorizi: ein Tipp pro Gewohnheit",
+            en: "Little Days: one tap per habit",
+            de: "Little Days: ein Tipp pro Gewohnheit",
             zh: "“小日子”：点一下就完成打卡"
           }
         },
         {
           src: "https://github.com/WeimeiZENG/Advent-Calendar-for-Healthy-Routine",
           type: "link",
-          alt: { en: "Xiaorizi on GitHub", de: "Xiaorizi auf GitHub", zh: "“小日子”的 GitHub 仓库" },
+          alt: { en: "Little Days on GitHub", de: "Little Days auf GitHub", zh: "“小日子”的 GitHub 仓库" },
           caption: { en: "Code and requirements on GitHub", de: "Code und Anforderungen auf GitHub", zh: "GitHub 上的代码和需求文档" }
         }
       ],

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
-  <rect width="1200" height="600" fill="#f6f3fb"/>
-  <g stroke="#e3dcf0"><path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M240 0V600M480 0V600M720 0V600M960 0V600"/></g>
-  <g stroke="#5b3fa0" stroke-width="12" fill="none"><path d="M200 220H300M500 220H600M800 220H900M1000 300V450H760M480 450H400V280"/></g>
+  <rect width="1200" height="600" fill="#fbf5f9"/>
+  <g stroke="#ead7e4"><path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M240 0V600M480 0V600M720 0V600M960 0V600"/></g>
+  <g stroke="#9b2f6e" stroke-width="12" fill="none"><path d="M200 220H300M500 220H600M800 220H900M1000 300V450H760M480 450H400V280"/></g>
   <g text-anchor="middle" font-size="20">
-    <rect x="40" y="160" width="160" height="120" fill="#2a1f45"/><text x="120" y="215" fill="#fff" font-weight="700">Concept</text><text x="120" y="242" fill="#d9d0ee" font-size="16">process · taxonomy</text>
-    <rect x="300" y="160" width="200" height="120" fill="#2a1f45"/><text x="400" y="215" fill="#fff" font-weight="700">Foundation</text><text x="400" y="242" fill="#d9d0ee" font-size="16">build · test plans</text>
-    <rect x="600" y="160" width="200" height="120" fill="#2a1f45"/><text x="700" y="215" fill="#fff" font-weight="700">Fit / gap</text><text x="700" y="242" fill="#d9d0ee" font-size="16">rollout sequence</text>
-    <rect x="900" y="160" width="200" height="140" fill="#2a1f45"/><text x="1000" y="215" fill="#fff" font-weight="700">Country rollouts</text><text x="1000" y="242" fill="#d9d0ee" font-size="16">requirements · UAT</text><text x="1000" y="266" fill="#d9d0ee" font-size="16">go / no-go</text>
-    <rect x="480" y="400" width="280" height="100" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><text x="620" y="445" fill="#2a1f45" font-weight="700">Improve</text><text x="620" y="472" fill="#2a1f45" font-size="16">feedback · enhancements</text>
+    <rect x="40" y="160" width="160" height="120" fill="#3a1f3d"/><text x="120" y="215" fill="#fff" font-weight="700">Concept</text><text x="120" y="242" fill="#ecc9df" font-size="16">process · taxonomy</text>
+    <rect x="300" y="160" width="200" height="120" fill="#3a1f3d"/><text x="400" y="215" fill="#fff" font-weight="700">Foundation</text><text x="400" y="242" fill="#ecc9df" font-size="16">build · test plans</text>
+    <rect x="600" y="160" width="200" height="120" fill="#3a1f3d"/><text x="700" y="215" fill="#fff" font-weight="700">Fit / gap</text><text x="700" y="242" fill="#ecc9df" font-size="16">rollout sequence</text>
+    <rect x="900" y="160" width="200" height="140" fill="#3a1f3d"/><text x="1000" y="215" fill="#fff" font-weight="700">Country rollouts</text><text x="1000" y="242" fill="#ecc9df" font-size="16">requirements · UAT</text><text x="1000" y="266" fill="#ecc9df" font-size="16">go / no-go</text>
+    <rect x="480" y="400" width="280" height="100" fill="#f4e7f0" stroke="#9b2f6e" stroke-width="4"/><text x="620" y="445" fill="#3a1f3d" font-weight="700">Improve</text><text x="620" y="472" fill="#3a1f3d" font-size="16">feedback · enhancements</text>
   </g>
-  <text x="1180" y="585" font-size="14" fill="#6b6280" text-anchor="end">Illustrative · not a real system</text>
+  <text x="1180" y="585" font-size="14" fill="#6e5468" text-anchor="end">Illustrative · not a real system</text>
 </svg>
