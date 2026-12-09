@@ -582,7 +582,7 @@ window.SITE = {
       },
       media: [
         {
-          src: "assets/img/stories/xiaorizi-app.jpg",
+          src: "assets/img/stories/xiaorizi-app-en.jpg",
           type: "image",
           alt: {
             en: "Home screen of the Little Days habit app (English version) with sleep, meal and exercise tiles",
