@@ -1,0 +1,16 @@
+/* Halley · Rose：同样的格子与导管，强调色换成墨粉紫。基于 halley.css，只改颜色。 */
+@import url("halley.css");
+:root {
+  --surface: #f4e7f0; --line: #e6cddd; --accent: #9b2f6e; --link: #862760;
+  --text: #241626; --muted: #5e4458; --cell: #3a1f3d; --cell-muted: #ecc9df; --grid: #f2e4ee; --offset: #e6cddd; --bg: #fbf5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1c1020; --surface: #2a1830; --text: #f4eaf1; --muted: #cdb3c5; --line: #4a2c4f; --accent: #f08cc4; --accent-text: #1c1020; --link: #f6a8d4;
+    --cell: #3a2142; --cell-muted: #ecc9df; --grid: #24152a; --offset: #4a2c4f;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1c1020; --surface: #2a1830; --text: #f4eaf1; --muted: #cdb3c5; --line: #4a2c4f; --accent: #f08cc4; --accent-text: #1c1020; --link: #f6a8d4;
+  --cell: #3a2142; --cell-muted: #ecc9df; --grid: #24152a; --offset: #4a2c4f;
+}

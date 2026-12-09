@@ -1,0 +1,113 @@
+/* Halley：受 Peter Halley “格子与导管”绘画启发。深墨紫的方块（cell）、粗直线（conduit）、淡薰衣草网格。
+   一个强调色（墨紫），无渐变、无发光；方块阴影是实色偏移，不是模糊投影。 */
+
+:root {
+  --bg: #f6f3fb;
+  --surface: #ece6f6;
+  --text: #1d1630;
+  --muted: #554a6e;
+  --line: #d6cceb;
+  --accent: #5b3fa0;
+  --accent-text: #ffffff;
+  --link: #4a3288;
+  --cell: #2a1f45;
+  --cell-text: #f6f3fb;
+  --cell-muted: #cfc4ea;
+  --grid: #e9e3f5;
+  --offset: #d6cceb;
+  --font-body: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-head: var(--font-body);
+  --head-weight: 800;
+  --head-tracking: -0.02em;
+  --radius: 0;
+  --radius-small: 0;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15102a; --surface: #211a3c; --text: #eeeaf7; --muted: #b6acd2; --line: #3b3163;
+    --accent: #b9a2ff; --accent-text: #15102a; --link: #c9b8ff;
+    --cell: #2c2352; --cell-text: #f6f3fb; --cell-muted: #cfc4ea; --grid: #1c1636; --offset: #3b3163;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15102a; --surface: #211a3c; --text: #eeeaf7; --muted: #b6acd2; --line: #3b3163;
+  --accent: #b9a2ff; --accent-text: #15102a; --link: #c9b8ff;
+  --cell: #2c2352; --cell-text: #f6f3fb; --cell-muted: #cfc4ea; --grid: #1c1636; --offset: #3b3163;
+  color-scheme: dark;
+}
+
+/* 淡网格背景：48px 方格，像图纸 */
+body {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.site-header { background: var(--bg); border-block-end: 4px solid var(--cell); }
+.brand { font-weight: 800; letter-spacing: -0.01em; }
+
+/* 首页大方块：深墨紫 cell，下边一条导管 */
+.hero { background: var(--cell); color: var(--cell-text); border-block-end: 12px solid var(--accent); }
+.hero a:not(.btn) { color: var(--cell-text); }
+.hero .muted, .hero .hero-label, .hero .hero-note, .hero .fact { color: var(--cell-muted); }
+.hero-name { font-size: clamp(2.6rem, 1.6rem + 5vw, 4.8rem); line-height: 0.95; letter-spacing: -0.035em; color: var(--cell-text); }
+.hero-headline { font-weight: 500; color: var(--cell-text); }
+.hero .btn { border-color: var(--cell-text); color: var(--cell-text); }
+.hero .btn-primary { background: var(--cell-text); color: var(--cell); border-color: var(--cell-text); }
+.hero .btn:hover { background: var(--accent); border-color: var(--accent); color: #ffffff; filter: none; }
+.avatar { border-radius: 0; border: 6px solid var(--cell-muted); box-shadow: 12px 12px 0 var(--accent); }
+
+/* 小节标题：一个实心小方块 + 一条横向导管 */
+.section-title {
+  display: flex; align-items: center; gap: 16px;
+  font-size: 1rem; text-transform: uppercase; letter-spacing: 0.1em;
+}
+.section-title::before { content: ""; inline-size: 24px; block-size: 24px; background: var(--cell); flex: none; }
+.section-title::after { content: ""; flex: 1; block-size: 4px; background: var(--accent); }
+:lang(zh) .section-title { letter-spacing: 0.15em; }
+
+/* 卡片 = 格子：粗边框 + 实色偏移阴影 */
+.card { background: var(--bg); border: 2px solid var(--cell); box-shadow: 8px 8px 0 var(--offset); }
+.card:hover { box-shadow: 8px 8px 0 var(--accent); }
+.card-title { letter-spacing: -0.015em; }
+.card-more { color: var(--accent); font-weight: 700; }
+
+.metric { background: var(--surface); border-inline-start: 6px solid var(--accent); padding: 8px 16px; }
+.metric-value { font-size: 2rem; letter-spacing: -0.03em; color: var(--text); }
+.tag { border-radius: 0; border-color: var(--line); }
+.tag:hover { border-color: var(--accent); color: var(--link); }
+.tl-item { border-block-start-color: var(--cell); }
+.tl-date { font-weight: 700; color: var(--text); }
+.quote { border-inline-start: 6px solid var(--accent); background: var(--surface); }
+.milestone-dot { border-radius: 0; }
+.core-skill { border: 2px solid var(--cell); background: var(--bg); }
+.figure-img, .card-img { border: 2px solid var(--cell); }
+.site-footer { border-block-start: 4px solid var(--cell); background: var(--bg); }
+a:hover { color: var(--accent); }
+.btn-primary:hover { filter: none; background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+
+/* 往下滚时，每一节轻轻浮现。只在浏览器支持、且用户没有关闭动画时生效 */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .page-home .section {
+      animation: halley-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 25%;
+    }
+    @keyframes halley-rise { from { transform: translateY(32px); } to { transform: none; } }
+  }
+}
+@media print {
+  body { background-image: none; }
+  .hero { background: none; color: inherit; border: 0; }
+  .card { box-shadow: none; }
+}
+
+/* 足迹地图：图钉用强调色，路线用实线导管 */
+.jm-pin { fill: var(--accent); stroke: var(--bg); }
+.jm-pin-dot { fill: var(--bg); }
+.jm-route { stroke: var(--accent); stroke-dasharray: none; stroke-linecap: square; stroke-width: 4; opacity: 0.6; }

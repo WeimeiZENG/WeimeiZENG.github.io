@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect width="1200" height="600" fill="#f6f3fb"/>
+  <g stroke="#e3dcf0"><path d="M0 150H1200M0 300H1200M0 450H1200M300 0V600M600 0V600M900 0V600"/></g>
+  <g stroke="#5b3fa0" stroke-width="14" fill="none"><path d="M420 150H780M900 210V390M780 450H420M300 390V210"/></g>
+  <g text-anchor="middle">
+    <rect x="180" y="90" width="240" height="120" fill="#2a1f45"/><text x="300" y="145" fill="#fff" font-size="24" font-weight="700">Process</text><text x="300" y="175" fill="#d9d0ee" font-size="17">design · KPIs</text>
+    <rect x="780" y="90" width="240" height="120" fill="#2a1f45"/><text x="900" y="145" fill="#fff" font-size="24" font-weight="700">Product</text><text x="900" y="175" fill="#d9d0ee" font-size="17">build it into the CRM</text>
+    <rect x="780" y="390" width="240" height="120" fill="#2a1f45"/><text x="900" y="445" fill="#fff" font-size="24" font-weight="700">Data</text><text x="900" y="475" fill="#d9d0ee" font-size="17">dashboards · monitoring</text>
+    <rect x="180" y="390" width="240" height="120" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="5"/><text x="300" y="445" fill="#2a1f45" font-size="24" font-weight="700">Improve</text><text x="300" y="475" fill="#2a1f45" font-size="17">root causes · regions</text>
+  </g>
+  <g fill="#5b3fa0"><rect x="560" y="260" width="36" height="36"/><rect x="604" y="260" width="36" height="36" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><rect x="560" y="304" width="36" height="36" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><rect x="604" y="304" width="36" height="36"/></g>
+  <text x="1180" y="585" font-size="14" fill="#6b6280" text-anchor="end">Illustrative · not a real system</text>
+</svg>

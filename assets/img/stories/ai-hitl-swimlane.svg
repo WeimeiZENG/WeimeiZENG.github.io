@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+  <rect width="1200" height="700" fill="#f6f3fb"/>
+  <path d="M0 175H1200M0 350H1200M0 525H1200" stroke="#e3dcf0" stroke-width="1"/>
+  <g fill="#2a1f45" font-size="20" font-weight="700">
+    <text x="28" y="95">AI workflow</text><text x="28" y="270">Inside sales</text><text x="28" y="445">Sales rep</text><text x="28" y="620">Customer</text>
+  </g>
+  <rect x="190" y="0" width="4" height="700" fill="#2a1f45"/>
+  <g stroke="#5b3fa0" stroke-width="10" fill="none">
+    <path d="M370 88H410"/>
+    <path d="M560 88H675V222"/>
+    <path d="M750 262H770V88H790"/>
+    <path d="M865 128V222"/>
+    <path d="M940 262H1055V397"/>
+    <path d="M1055 477V572"/>
+  </g>
+  <g font-size="16" fill="#ffffff" text-anchor="middle">
+    <rect x="220" y="48" width="150" height="80" fill="#2a1f45"/><text x="295" y="84">Read</text><text x="295" y="105">request</text>
+    <rect x="410" y="48" width="150" height="80" fill="#2a1f45"/><text x="485" y="84">Collect info,</text><text x="485" y="105">propose match</text>
+    <rect x="790" y="48" width="150" height="80" fill="#2a1f45"/><text x="865" y="84">Draft opportunity</text><text x="865" y="105">&amp; quote</text>
+  </g>
+  <g font-size="16" fill="#2a1f45" text-anchor="middle">
+    <rect x="600" y="222" width="150" height="80" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><text x="675" y="257">Confirm lead &amp;</text><text x="675" y="278">account match</text>
+    <rect x="790" y="222" width="150" height="80" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><text x="865" y="257">Assign</text><text x="865" y="278">the quote</text>
+    <rect x="980" y="397" width="150" height="80" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><text x="1055" y="432">Validate &amp;</text><text x="1055" y="453">send quote</text>
+    <rect x="980" y="572" width="150" height="80" fill="#ffffff" stroke="#2a1f45" stroke-width="3"/><text x="1055" y="607">Receives</text><text x="1055" y="628">quote</text>
+  </g>
+  <g font-size="15" fill="#5b3fa0" font-weight="700">
+    <rect x="230" y="600" width="22" height="22" fill="#e9e3f5" stroke="#5b3fa0" stroke-width="4"/><text x="262" y="617">= human checkpoint</text>
+    <rect x="230" y="636" width="22" height="22" fill="#2a1f45"/><text x="262" y="653">= AI step</text>
+  </g>
+  <text x="1180" y="690" font-size="14" fill="#6b6280" text-anchor="end">Illustrative · not a real system</text>
+</svg>
