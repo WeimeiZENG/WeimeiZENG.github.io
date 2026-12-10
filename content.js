@@ -477,9 +477,9 @@ window.SITE = {
             zh: "示意泳道图：客户发来报价请求，AI 工作流理解请求并起草报价，销售确认数据、审核、批准并发送"
           },
           caption: {
-            en: "Where people stay in the loop — illustrative, not a real system",
-            de: "Wo Menschen im Loop bleiben – illustrativ, kein echtes System",
-            zh: "人在哪些环节把关（示意图，非真实系统）"
+            en: "Where people stay in the loop — simplified and illustrative, not a real system",
+            de: "Wo Menschen im Loop bleiben – vereinfacht und illustrativ, kein echtes System",
+            zh: "人在哪些环节把关（简化示意图，非真实系统）"
           }
         }
       ],
